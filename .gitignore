@@ -1,0 +1,17 @@
+# Archivos compilados
+build/
+bin/
+target/
+
+# Archivos temporales de Eclipse
+.metadata/
+*.tmp
+*.bak
+*.swp
+
+# Configuración local de Eclipse
+.settings/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
